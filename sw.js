@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dinosaur-happy-cooking-v1';
+const CACHE_NAME = 'dinosaur-happy-cooking-v2';
 const APP_SHELL = [
   './',
   './index.html',
