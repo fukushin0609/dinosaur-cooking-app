@@ -1,0 +1,26 @@
+{
+  "name": "恐竜ちゃんのハッピークッキング＆ドレスアップ",
+  "short_name": "恐竜ちゃんクッキング",
+  "description": "恐竜ちゃんと料理を作って、衣装を集めて楽しむハッピークッキングアプリ",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff8f0",
+  "theme_color": "#ffb347",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
